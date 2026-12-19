@@ -1,0 +1,16 @@
+# Learnings — plain-English notes
+One note per concept we use. Short, with analogies. Add a note whenever code uses a new idea, and link it here.
+1. [The problem: LLM fingerprinting](01-the-problem-llm-fingerprinting.md)
+2. [Classification, labels, train vs test](02-classification-and-labels.md)
+3. [Metrics](03-metrics.md)
+4. [TF-IDF](04-tfidf.md)
+5. [Logistic regression](05-logistic-regression.md)
+6. [Transformers & fine-tuning](06-transformers-and-fine-tuning.md)
+7. [Cross-validation](07-cross-validation.md)
+8. [Style features + gradient boosting](08-hand-made-features-and-gbdt.md)
+9. [Overfitting](09-overfitting-and-regularization.md)
+10. [LoRA & small LLMs](10-lora-and-small-llms.md)
+11. [Ensembling & stacking](11-ensembling-and-stacking.md)
+12. [Leakage & the leaderboard](12-leakage-and-leaderboard.md)
+13. [Kaggle workflow](13-kaggle-workflow.md)
+14. [Reproducibility & logging](14-reproducibility-and-logging.md)
